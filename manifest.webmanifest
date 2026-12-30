@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Mabar Padel - Courtyard Padel Club",
+  "short_name": "Mabar Padel",
+  "description": "Pendaftaran, patungan, dan rotasi Americano Courtyard Padel Club",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#065f46",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
