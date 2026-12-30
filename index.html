@@ -64,14 +64,14 @@
       <section class="card">
         <h2 class="font-bold text-base mb-3">Daftar Ikut Mabar</h2>
         <form id="formAdd" class="flex flex-col sm:flex-row gap-2.5">
-          <input id="inpName" type="text" required maxlength="40" autocomplete="name" aria-label="Nama" placeholder="Ketik nama lo..." class="field flex-1">
-          <select id="inpLevel" aria-label="Level" class="field">
+          <input id="inpName" type="text" required maxlength="40" autocomplete="name" aria-label="Nama" placeholder="Ketik nama lo..." class="field sm:flex-1 sm:min-w-0">
+          <select id="inpLevel" aria-label="Level" class="field sm:w-auto">
             <option>Beginner</option>
             <option>Upper Beginner</option>
             <option selected>Intermediate</option>
             <option>Advanced</option>
           </select>
-          <button type="submit" class="btn-main px-5 py-2.5 text-sm">+ Ikut Main</button>
+          <button type="submit" class="btn-main px-5 py-2.5 text-sm shrink-0">+ Ikut Main</button>
         </form>
         <div class="mt-3.5 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
           <div>💳 Transfer ke: <strong id="dispPayment" class="text-slate-800 select-text">-</strong></div>
